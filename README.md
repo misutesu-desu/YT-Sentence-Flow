@@ -43,7 +43,7 @@ YouTube's default captions deliver text in tiny, broken fragments. This creates 
 ## 🛠️ Installation
 
 ### 📥 User Installation (Recommended)
-1. Install [Tampermonkey](https://www.tampermonkey.net/) for your browser.
+1. Install [Violentmonkey](https://violentmonkey.github.io/get-it/) for your browser.
 2. Visit the [Greasy Fork Page](https://greasyfork.org/tr/scripts/578170-youtube-sentence-flow-advanced-subtitle-merger).
 3. Click **Install**.
 4. Open any YouTube video and turn on Captions (CC).
