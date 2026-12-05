@@ -70,6 +70,8 @@ The script uses a `ResizeObserver` to track the player dimensions and `Passive N
 ## 💬 Support & Community
 If **YT-Sentence-Flow** improved your watching experience, please give this repository a ⭐ **Star**! It helps others find the tool and keeps me motivated to add new features.
 
+You can also [sponsor me on GitHub](https://github.com/sponsors/misutesu-desu).
+
 Developed with ❤️ by [misutesu-desu](https://github.com/misutesu-desu).
 
 ---
